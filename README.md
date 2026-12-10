@@ -54,6 +54,7 @@ A list of awesome Twitch/streaming-related tools.
  - [Twitch Emote Spray](https://github.com/andrej-ilic/twitch-emote-spray) - Twitch Emote Spray is a twitch overlay that displays emotes posted in chat. [🌎🆓]
  - [Twitch Interactive Chat Overlay](https://github.com/talk2MeGooseman/twitch-interactive-overlay) - Twitch Interactive Chat Overlay is a simple and fun overlay to add to your stream that gives chat a new way to interact with you and fellow members of chat. [🌎🆓]
  - [Twitch Tools by \@CommanderRoot](https://twitch-tools.rootonline.de/) - A collection of tools for Twitch. [🆓]
+ - [twitch-live-transcribe](https://github.com/carrier3rd/twitch-live-transcribe) - Transcribe a Twitch stream while it's live with Whisper; a growing text transcript and SRT subtitles. [🌎🆓]
  - [TwitchListOverlay](https://github.com/matthewjohnston4/TwitchListOverlay) - A simple OBS overlay to allow a Twitch channel's broadcaster or mods to add a titled list of items to their stream, via Twitch chat commands or an OBS broadcast dock. [🌎]
  - [chat.vote](https://chat.vote) - A site that lets you make polls that you vote on by typing in chat. Also has raffles and strawpoll-style shareable polls. [🆓]
  - [emoteJAM](https://tsoding.github.io/emoteJAM/) - A simple website that generates animated emotes from static images. [🌎🆓]
