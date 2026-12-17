@@ -33,6 +33,7 @@ A list of awesome Twitch/streaming-related tools.
  - [Kudo Pepega](https://teclu.github.io/Kudo-Pepega/) - A Group Card Alternative. Free of charge; no pesky catches. [🌎🆓]
  - [Levi506's Emote Tester](https://levi506.net/emote-tester) - Test emotes for scaling/contrast issues before they're uploaded. [🆓]
  - [MakeEmoji](https://makeemoji.com/) - The #1 Free Online Emoji Maker for Custom Animated Emojis. [🆓]
+ - [Marly Studio](https://marly.studio) - Paste a Twitch, Kick or TikTok VOD link and get AI-picked vertical clips with captions, cut at the source frame rate up to 60fps. Free 4 hours a week, no signup. [🆓/💸]
  - [NightBot](https://nightbot.tv) - A chat bot for Twitch, YouTube, and Trovo that allows you to automate your live stream's chat with moderation and new features, allowing you to spend more time entertaining your viewers. [🆓]
  - [NowPlaying](https://widget.nowplaying.site/) - Show your currently playing song by connecting your StreamElements & Spotify accounts. [🆓]
  - [OBS Stats on Stream](https://obsproject.com/forum/resources/obs-stats-on-stream.1319/) - An OBS script to show OBS stats on stream as Text Source and/or print in chat.. [🌎🆓]
