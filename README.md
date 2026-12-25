@@ -25,6 +25,7 @@ A list of awesome Twitch/streaming-related tools.
  - [DecAPI](https://decapi.me/) - API provider/proxy that provides plaintext responses. [🌎🆓]
  - [Emote Tester](https://emotetester.gempir.com/) - Test your emotes in fake chat rooms before uploading. [🌎🆓]
  - [EmoteDisplay](https://github.com/instafluff/EmoteDisplay#emotedisplay) - Display the latest Twitch Chat Emote on stream! [🌎🆓]
+ - [EmoteMaker](https://emotemaker.app/) - Browser-based Twitch, Discord, Kick, and 7TV/BTTV/FFZ emote, sub badge (72/36/18 px under 25 KB), and animated GIF/APNG resizer & compressor with no upload or sign-up for resizing tools, plus optional paid AI emote generation credits. [🆓/💸]
  - [Fossabot](https://fossabot.com) - A Twitch chat bot that has all the features you need to create the ultimate chat experience for yourself and your audience. [🆓]
  - [FrankerFaceZ](https://frankerfacez.com) - 3rd party emote service featuring wide emotes. [🆓]
  - [Frosty](https://www.frostyapp.io/) - Frosty lets you watch Twitch with 7TV, BTTV, and FFZ emotes (on iOS & Android). [🌎🆓]
