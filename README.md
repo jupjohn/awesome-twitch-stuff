@@ -44,6 +44,7 @@ A list of awesome Twitch/streaming-related tools.
  - [Rewards](https://rewards.nerixyz.de/) - An application that manages custom Twitch rewards. [🌎🆓]
  - [StreamElements](https://streamelements.com) - The ultimate streamer platform. [🆓/💸]
  - [StreamLabs](https://streamlabs.com/) - All-in-one suite for live streamers. [🆓/💸]
+ - [StreamPulse](https://streampulse.stream) - Browser extension that maps Twitch VOD chat reactions to help find moments and clip any point. [🆓]
  - [Supibot](https://supinic.com) - Multiplatform, utility & novelty chat bot. [🆓]
  - [Tenami](https://tenami.tv/) - Rent your favorite TV shows and movies for livestreams on YouTube and Twitch. [💸]
  - [That Horse Game](https://luscious.dev/overlay/horse) - A horse game overlay [🆓]
