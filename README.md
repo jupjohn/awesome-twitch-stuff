@@ -48,6 +48,7 @@ A list of awesome Twitch/streaming-related tools.
  - [Tenami](https://tenami.tv/) - Rent your favorite TV shows and movies for livestreams on YouTube and Twitch. [💸]
  - [That Horse Game](https://luscious.dev/overlay/horse) - A horse game overlay [🆓]
  - [ThePositiveBot](https://roaringiron.com/thepositivebot/) - A Twitch.tv Chatbot, packed with hours of fun and entertaining features to improve the offline chatting experience. [🆓]
+ - [TinyGIF](https://tinygif.app/twitch-emote-resizer) - Free browser-local GIF compressor and animated emote resizer for Twitch, Discord, Kick, and Slack (WebAssembly powered, no uploads). [🆓]
  - [Titlechange\_bot](https://www.twitch.tv/titlechange_bot/about) - Chatbot mentioning people whenever streamer goes live/offline or changes title/game. [🌎🆓]
  - [Twichat](https://twitchat.fr/) - Alternative Twitch chat for streamers with lots of extra features for enhanced streaming comfort [🌎🆓]
  - [Twitch Emote Resizer](https://tma02.github.io/twitch-emote-resizer/) - Quick and easy way to resize images to Twitch emote and badge sizes online with your browser. [🌎🆓]
